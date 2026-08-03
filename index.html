@@ -9,34 +9,61 @@
   <body>
     <header>
       <nav>
-        <img src="" alt="logo" />
-        <a href="">Choose your bundle</a>
+        <img src="./img/SundryLogo.svg" alt="Sundrylogo" />
+        <a href="" class="dark-green-button">Choose your bundle</a>
+        <button>
+          <svg class="menu-button" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24">
+	<path d="M0 0h24v24H0z" fill="none" />
+	<path fill="#0c4220" d="M4 17.27v-1h16v1zm0-4.77v-1h16v1zm0-4.77v-1h16v1z" />
+</svg>
+        </button>
+          
       </nav>
     </header>
     <main>
-      <section>
-        <img src="" alt="grape" />
+      <section class="kitchen-needs-section">
+        <img src="./img/Grape.png" alt="grape" class="grapeImg" />
         <article>
-          <h1>Everything Your Kitchen Needs in One Order</h1>
+          <h1>
+            <span>Everything Your</span><span>Kitchen Needs in</span
+            ><span>One Order</span>
+          </h1>
           <p>
-            No more market runs. No more forgotten items. Get a complete food
-            bundle tailored for your family delivered fast
+            <span> No more market runs. No more forgotten items. </span>
+           <span>Get a complete food
+            bundle tailored for your family</span>  <span>delivered fast</span> 
           </p>
-          <a href="">Choose Your Bundle</a>
+          <a href="" class="dark-green-button">Choose Your Bundle</a>
         </article>
         <div class="grouped-pictures">
-          <div class="rounded-image"></div>
-          <img src="" alt="" />
-          <img src="" alt="" />
+          <img
+            src="./img/veggie-basket.png"
+            alt="veggie-basket"
+            class="veggie-basket"
+          />
+          <img src="./img/veggies.png" alt="veggies" class="veggies" />
+        </div>
+        <div class="mobile-kitchen-section-image">
+          <img src="./img/mobilePotato.png" alt="potato">
+          <div class="mobile-middle-img">
+            <img src="./img/mobileKitchenMiddleImg.png" alt="veggies">
+          </div>
+          <img src="./img/mobileFruits.png" alt="Friuts">
         </div>
       </section>
 
-      <section>
-        <img src="" alt="" />
+      <section class="work-is-demanding">
+        <div class="grocery-bag-wrapper">
+          <img
+            src="./img/GroceryBag.png"
+            alt="grocery-bag"
+            class="grocery-bag"
+          />
+        </div>
         <article>
           <h2>
-            Work is demanding. Life is busy.Feeding your family shouldn't be a
-            daunting task too.
+            <span>Work is demanding. Life is busy.</span><span>Feeding your family shouldn't</span> <span>be a
+            daunting task too.</span>
           </h2>
           <p>
             Skip the stress of grocery shopping. Our Smart Family Food Bundle
@@ -44,33 +71,26 @@
             delivered in one order. Perfect for busy homes. Perfect for the week
             ahead
           </p>
-          <a href="">Shop Now</a>
+          <a href="" class="dark-green-button">Shop Now</a>
         </article>
-        <img src="" alt="leaf" /><img src="" alt="leaf" /><img
-          src=""
-          alt="leaf"
-        /><img src="" alt="leaf" /><img src="" alt="leaf" /><img
-          src=""
-          alt="leaf"
-        />
       </section>
 
-      <section>
+      <section class="perfect-bundle">
         <header>
           <h2>Pick the Perfect Bundle for Your Home</h2>
           <p>Carefully selected food items to cover your meals for the week</p>
+          <div class="button-container">
+            <button class="button-white">Weekly</button>
+            <button class="button-green">Monthly</button>
+          </div>
         </header>
         <div>
-          <div class="buttons">
-            <button>Weekly</button>
-            <button>Monthly</button>
-          </div>
           <div class="card-container">
             <div class="card">
               <div class="card-content">
-                <img src="" alt="cardImage" />
-                <h2></h2>
-                <p></p>
+                <img src="./img/cardImage.png" alt="cardImage" />
+                <h2>Small Family Bundle</h2>
+                <p>Perfect for 1-2 people</p>
                 <ul>
                   <li>Rice</li>
                   <li>Garri</li>
@@ -78,16 +98,19 @@
                   <li>Fresh Vegetabales</li>
                   <li>Tomato & Pepper</li>
                 </ul>
-                <p>covers 5-7 days</p>
+                <p class="lightGreenButton">covers 5-7 days</p>
               </div>
-              <div><span>$25</span><span>You save $2</span></div>
+              <div class="save-text-container">
+                <span class="dollar">$25</span
+                ><span class="yellow-save-text">You save $2</span>
+              </div>
               <a href="">Select bundle</a>
             </div>
             <div class="card">
               <div class="card-content">
-                <img src="" alt="cardImage" />
-                <h2></h2>
-                <p></p>
+                <img src="./img/cardImage.png" alt="cardImage" />
+                <h2>Medium Family Bundle</h2>
+                <p>Perfect for 3-4 people</p>
                 <ul>
                   <li>Rice</li>
                   <li>Garri</li>
@@ -95,16 +118,19 @@
                   <li>Fresh Vegetabales</li>
                   <li>Tomato & Pepper</li>
                 </ul>
-                <p>covers 5-7 days</p>
+                <p class="lightGreenButton">covers 5-7 days</p>
               </div>
-              <div><span>$25</span><span>You save $2</span></div>
+              <div class="save-text-container">
+                <span>$25</span
+                ><span class="yellow-save-text">You save $2</span>
+              </div>
               <a href="">Select bundle</a>
             </div>
             <div class="card">
               <div class="card-content">
-                <img src="" alt="cardImage" />
-                <h2></h2>
-                <p></p>
+                <img src="./img/cardImage.png" alt="cardImage" />
+                <h2>Large Family Bundle</h2>
+                <p>Perfect for 5+ people</p>
                 <ul>
                   <li>Rice</li>
                   <li>Garri</li>
@@ -112,9 +138,12 @@
                   <li>Fresh Vegetabales</li>
                   <li>Tomato & Pepper</li>
                 </ul>
-                <p>covers 5-7 days</p>
+                <p class="lightGreenButton">covers 5-7 days</p>
               </div>
-              <div><span>$25</span><span>You save $2</span></div>
+              <div class="save-text-container">
+                <span>$25</span
+                ><span class="yellow-save-text">You save $2</span>
+              </div>
               <a href="">Select bundle</a>
             </div>
           </div>
@@ -122,78 +151,100 @@
         <img src="" alt="flower" />
       </section>
 
-      <section>
+      <section class="why-section">
         <header>
-          <p>Why Families Love Our Bundles</p>
+          <h2>Why Families Love Our Bundles</h2>
         </header>
-        <img src="" alt="leaf" /><img src="" alt="leaf" /><img
-          src=""
-          alt="leaf"
-        />
-        <div>
-          <div>
-            <img src="" alt="money" />
-            <p>Save money</p>
-            <p>
-              Bundled pricing helps you spend less than buying items seperately
-            </p>
-          </div>
-          <div>
-            <img src="" alt="time" />
-            <p>Save Time</p>
-            <p>
-              Save Time No more walking through crowded markets or long shopping
-              lists
-            </p>
-          </div>
-          <div>
-            <img src="" alt="home" />
-            <p>Peace of Mind</p>
-            <p>Know your kitchen is fully Stocked for the week.</p>
-          </div>
-          <div>
-            <img src="" alt="message tick" />
-            <p>No Forgotten Items</p>
-            <p>
-              Everything You need is already included, no last minute stress.
-            </p>
-          </div>
+        <div class="why-article-container">
+          <article class="">
+            <div class="icon-container">
+              <img src="./img/moneyIcon.svg" class="" alt="money" />
+            </div>
+            <div class="why-wording">
+              <h2>Save money</h2>
+              <p>
+                Bundled pricing helps you spend less than buying items
+                seperately
+              </p>
+            </div>
+          </article>
+          <article>
+            <div class="icon-container">
+              <img src="./img/timeIcon.svg" class="" alt="time" />
+            </div>
+            <div class="why-wording">
+              <h2>Save Time</h2>
+              <p>
+                Save Time No more walking through crowded markets or long
+                shopping lists
+              </p>
+            </div>
+          </article>
+          <article>
+            <div class="icon-container">
+              <img src="./img/homeIcon.svg" class="" alt="home" />
+            </div>
+            <div class="why-wording">
+              <h2>Peace of Mind</h2>
+              <p>Know your kitchen is fully Stocked for the week.</p>
+            </div>
+          </article>
+          <article>
+            <div class="icon-container">
+              <img src="./img/readIcon.svg" class="" alt="message tick" />
+            </div>
+            <div class="why-wording">
+              <h2>No Forgotten Items</h2>
+              <p>
+                Everything You need is already included, no last minute stress.
+              </p>
+            </div>
+          </article>
         </div>
-        <img src="" alt="fruits" />
-        <img src="" alt="potato" />
       </section>
 
-      <section>
+      <section class="value-section">
         <header>
           <h2>More Value In Every Order</h2>
         </header>
         <div>
-          <img src="" alt="deliveryImage" />
-          <div>
-            <div>
-              <img src="" alt="" />
+          <img
+            src="./img/valueImage.png"
+            alt="value-image"
+            class="value-img"
+          />
+          <div class="value-article-container">
+            <article>
+              <div>
+                <img src="./img/cartIcon.png" alt="cartIcon" />
+              </div>
+
               <p>Optional add-ons (meat, fish, fruits)</p>
-            </div>
-            <div>
-              <img src="" alt="" />
+            </article>
+            <article>
+              <div><img src="./img/busIcon.png" alt="busIcon" /></div>
+
               <p>Free delivery on orders on worth #50,000 and above</p>
-            </div>
-            <div>
-              <img src="" alt="" />
+            </article>
+            <article>
+              <div>
+                <img src="./img/flashIcon.png" alt="flashIcon" />
+              </div>
+
               <p>Same day delivery Available</p>
-            </div>
+            </article>
           </div>
         </div>
         <img src="" alt="carrot" />
         <a href="">Check Delivery & Offers ></a>
       </section>
 
-      <section>
-        <img src="" alt="leaf" />
+      <section class="trusted-section">
+        <!-- <img src="" alt="leaf" class="leaf" /> -->
         <div>
           <h2>
             <p>Trusted by</p>
-            <p>Busy <span>Families</span> Across Lagos</p>
+            <p>Busy <span style="color: #F5CD4C;">Families</span> Across Lagos</p>
           </h2>
           <div class="arrow">
             <img src="" alt="leftArrow" />
@@ -237,29 +288,30 @@
         </div>
       </section>
 
-      <section>
-        <div>
-          <img src="" alt="iphone" />
-          <img src="" alt="groceries" />
-          <img src="" alt="rider" />
+      <section class="fast-reliable-delivery-section">
+        <div class="fast-reliable-content">
           <div>
-            <div>
-              <h2>Fast, Reliable delivery</h2>
-              <ul>
-                <li>Delivery to your doorstep</li>
-                <li>Available across lagos</li>
-                <li>Same day delivery available</li>
-              </ul>
-            </div>
-            <img src="" alt="fruits" />
+            <h2>Fast, Reliable delivery</h2>
+            <ul>
+              <li>Delivery to your doorstep</li>
+              <li>Available across lagos</li>
+              <li>Same day delivery available</li>
+            </ul>
+          </div>
+          <div>
+            <img src="" alt="iphone" />
+            <img src="" alt="groceries" />
+            <img src="" alt="rider" />
           </div>
         </div>
+        <!-- <img src="" alt="fruits" /> -->
+        <!-- <img src="./img/reliable-section.png" alt="" style="width: 100%" /> -->
       </section>
 
-      <section>
-        <img src="" alt="meat" />
-        <div>
-          <h2>Make Feeding Your Family Easier Today</h2>
+      <section class="feeding-section">
+        <!-- <img src="" alt="meat" />
+        <div> -->
+          <h2 style="color: #0c4220;">Make Feeding Your Family Easier Today</h2>
           <p>
             <span
               >Don't wait till your kitchen is empty. Choose your bundle,
@@ -268,12 +320,13 @@
             <span>your order, and relax, we'll handle the rest.</span>
           </p>
         </div>
-        <img src="" alt="meat" />
-        <a href="">Order Your Bundle Now</a>
+        <!-- <img src="" alt="meat" /> -->
+        <a href="" class="dark-green-button">Order Your Bundle Now</a>
       </section>
     </main>
 
     <footer>
+      <div class="footer-wrapper">
       <div>
         <p>Our Social Media <span>Handles</span></p>
         <div>
@@ -304,6 +357,7 @@
         <a href="">Affiliate Privacy Policy</a>
         <a href="">Privacy policy</a>
         <a href="">Terms and condition</a>
+      </div>
       </div>
     </footer>
   </body>
