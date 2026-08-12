@@ -127,6 +127,26 @@ nav {
   .leaf {
     position: absolute;
   }
+  .grocery-bag-wrapper {
+    position: relative;
+    .grocery-leaf1 {
+      position: absolute;
+      top: -80px;
+    }
+    .grocery-leaf2 {
+      position: absolute;
+      bottom: 180px;
+      left: -60px;
+    }
+    .grocery-leaf3 {
+      position: absolute;
+      top: 200px;
+    }
+    .grocery-leaf4 {
+      position: absolute;
+      bottom: 0;
+    }
+  }
   .grocery-bag {
     width: 393px;
     height: 602px;
@@ -135,6 +155,8 @@ nav {
     display: flex;
     flex-direction: column;
     gap: 32px;
+    justify-content: center;
+    align-self: center;
 
     a {
       align-self: flex-start;
@@ -212,6 +234,7 @@ nav {
       justify-content: center;
       gap: 10px;
       box-shadow: 0px 8.71px 23.23px 0px #00000029;
+      transition: transform 0.5s ease;
       .card-content {
         display: flex;
         flex-direction: column;
@@ -290,6 +313,7 @@ nav {
     }
     .card:hover {
       border: 1px solid #f5cd4c;
+      transform: scale(1.05);
     }
   }
 }
@@ -300,8 +324,34 @@ nav {
   flex-direction: column;
   align-items: center;
   gap: 24px;
+  position: relative;
+  .bunchFruits {
+    position: absolute;
+    right: 0;
+  }
+  .potato {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+  }
   header {
     text-align: center;
+    position: relative;
+    .whyLeaf1 {
+      position: absolute;
+      right: -70px;
+      top: -50px;
+    }
+    .whyLeaf2 {
+      position: absolute;
+      left: -75px;
+      top: 0px;
+    }
+    .whyLeaf3 {
+      position: absolute;
+      top: -35px;
+      right: -70px;
+    }
   }
   .icon-container {
     padding: 20px;
@@ -337,6 +387,15 @@ nav {
   flex-direction: column;
   gap: 40px;
   align-items: center;
+  position: relative;
+  .meatMobile {
+    display: none;
+  }
+  .carrot {
+    position: absolute;
+    bottom: 170px;
+    right: 0;
+  }
   h2 {
     font-weight: 700;
     font-size: 42px;
@@ -379,21 +438,211 @@ nav {
   display: flex;
   gap: 56px;
   justify-content: center;
-  align-items: center;
+  /* justify-content: center;
+  align-items: center; */
+  .trusted-text {
+    display: flex;
+    flex-direction: column;
+    gap: 56px;
+    text-align: center;
+    /* align-items: center; */
+    /* justify-content: center; */
+  }
+  .desktop-arrow {
+    align-self: center;
+    /* margin-right: 40px; */
+    display: flex;
+    gap: 26px;
+  }
+  .arrow {
+    border: none;
+    background-color: #0c4220;
+    height: 37px;
+    width: 37px;
+    border-radius: 50%;
+    color: white;
+  }
+  .mobile-arrow {
+    display: none;
+  }
   h2 {
     font-weight: 700;
     font-size: 82px;
     line-height: 120%;
     color: #0c4220;
   }
+  .trusted-card-wrapper {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    .trusted-card1 {
+      position: relative;
+      /* padding: 40px; */
+      width: 430px;
+      height: 310px;
+      border-radius: 36px;
+      background: #f8f8f8;
+      transform: rotate(6deg);
+      .beefImg {
+        width: 430px;
+        border-bottom-left-radius: 10px;
+        border-top-right-radius: 10px;
+      }
+      div {
+        padding-top: 80px;
+        padding-inline: 30px;
+      }
+      p {
+        font-weight: 600;
+        font-size: 20px;
+        line-height: 150%;
+        text-align: center;
+        /* padding-top: 60px;
+        padding-inline: 50px; */
+      }
+      img {
+        width: 100%;
+        position: absolute;
+        bottom: 0;
+        border-bottom-left-radius: 10px;
+        border-top-right-radius: 10px;
+      }
+    }
+    .trusted-card2 {
+      position: absolute;
+      width: 430px;
+      height: 310px;
+      border-radius: 36px;
+      background: #f5cd4c;
+      /* top: 10px;
+      right: 10px; */
+      right: -42px;
+      transform: rotate(26deg);
+      .trustedImg1 {
+        width: 200px;
+        border-bottom-left-radius: 10px;
+        border-top-right-radius: 10px;
+      }
+      .trustedImg2 {
+        width: 200px;
+        right: 0;
+        border-bottom-left-radius: 10px;
+        border-top-right-radius: 10px;
+      }
+      div {
+        padding-top: 80px;
+        padding-inline: 30px;
+      }
+      p {
+        font-weight: 600;
+        font-size: 20px;
+        line-height: 150%;
+        text-align: center;
+        /* padding-top: 60px;
+        padding-inline: 50px; */
+      }
+      img {
+        width: 100%;
+        position: absolute;
+        bottom: 0;
+        border-bottom-left-radius: 10px;
+        border-top-right-radius: 10px;
+      }
+    }
+    .trusted-card3 {
+      position: absolute;
+      width: 430px;
+      height: 310px;
+      /* padding-block: 60px;
+      padding-inline: 50px; */
+      border-radius: 36px;
+      background: #52bc6e;
+      /* bottom: 10px;
+      left: 10px; */
+      left: -40px;
+      transform: rotate(-5deg);
+      div {
+        padding-top: 80px;
+        padding-inline: 30px;
+      }
+      p {
+        font-weight: 600;
+        font-size: 20px;
+        line-height: 150%;
+        text-align: center;
+        /* padding-top: 60px;
+        padding-inline: 50px; */
+      }
+      img {
+        width: 100%;
+        position: absolute;
+        bottom: 0;
+        border-bottom-left-radius: 10px;
+        border-top-right-radius: 10px;
+      }
+    }
+  }
 }
 .fast-reliable-delivery-section {
   padding-block: 160px;
   padding-inline: 120px;
   background: #f5cd4c;
+  display: flex;
+  justify-content: center;
+  position: relative;
+  .meatDesktop {
+    position: absolute;
+    right: 0;
+    bottom: -300px;
+  }
   .fast-reliable-content {
+    background: #52bc6e;
+    width: 1200px;
+    height: 366px;
     display: flex;
     justify-content: space-between;
+    padding: 50px;
+    border-radius: 24px;
+    background-image: url(./img/image-removebg-preview\ 2.png);
+    position: relative;
+    .bananaImg {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      border-bottom-left-radius: 12px;
+    }
+    .fast-reliable-text {
+      display: flex;
+      flex-direction: column;
+      gap: 40px;
+      h2 {
+        font-weight: 800;
+        line-height: 120%;
+        color: white;
+      }
+      ul {
+        list-style-position: inside;
+        color: white;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        font-weight: 600;
+        line-height: 150%;
+        font-size: 15px;
+      }
+    }
+    .fast-reliable-image-container {
+      position: relative;
+      .fast1 {
+        position: absolute;
+      }
+      .fast2 {
+        position: absolute;
+      }
+      .fast3 {
+        position: absolute;
+      }
+    }
   }
 }
 .feeding-section {
@@ -404,6 +653,36 @@ nav {
   gap: 32px;
   align-items: center;
   justify-content: center;
+  text-align: center;
+  position: relative;
+  .feedingMeat {
+    position: absolute;
+    left: 0;
+  }
+  .feeding-text {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    a {
+      font-size: 16px;
+      font-weight: 600;
+      line-height: 100%;
+    }
+    p {
+      display: flex;
+      flex-direction: column;
+      color: #4f6657;
+      line-height: 150%;
+      font-weight: 400;
+      font-size: 16px;
+    }
+    h2 {
+      color: #0c4220;
+      font-weight: 700px;
+      line-height: 120%;
+      font-size: 34px;
+    }
+  }
 }
 footer {
   padding-inline: 50px;
@@ -424,8 +703,49 @@ footer {
   span {
     display: block;
   }
+  .social-container {
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+    div {
+      display: flex;
+      gap: 10px;
+    }
+  }
+  .find-us-container {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    .find-us-text {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+  }
+  .need-help-container {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  .make-money-container {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  .about-us-container {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
 }
 @media screen and (max-width: 767px) {
+  .grocery-leaf3 {
+    width: 50px;
+  }
+  .mobile-arrow {
+    align-self: center;
+    margin-top: 70px;
+  }
   nav {
     padding-inline: 26px;
     .dark-green-button {
@@ -534,6 +854,15 @@ footer {
   }
   .value-section {
     padding-inline: 20px;
+    .meatMobile {
+      display: block;
+      position: absolute;
+      right: 0;
+      bottom: 300px;
+    }
+    .carrot {
+      display: none;
+    }
     h2 {
       font-size: 22px;
       line-height: 120%;
@@ -557,6 +886,12 @@ footer {
   }
   .trusted-section {
     flex-direction: column;
+    .mobile-arrow {
+      display: block;
+    }
+    .desktop-arrow {
+      display: none;
+    }
     h2 {
       font-size: 37px;
       line-height: 120%;
@@ -565,23 +900,187 @@ footer {
     padding-inline: 54px;
     gap: 32px;
   }
+  .fast-reliable-delivery-section {
+    padding-block: 100px;
+    padding-inline: 26px;
+    .fast-reliable-content {
+      padding-left: 30px;
+    }
+    .fast-reliable-text {
+      justify-content: flex-start;
+      h2 {
+        font-size: 32px;
+      }
+      ul {
+        font-size: 10px;
+      }
+    }
+    .fast-reliable-image-container {
+      .fast1 {
+        display: none;
+      }
+      .fast2 {
+        display: none;
+      }
+      .fast3 {
+        right: -100px;
+        bottom: -100px;
+        width: 300px;
+      }
+    }
+  }
+  .feeding-section {
+    padding-block: 100px;
+    padding-inline: 59px;
+    a {
+      font-size: 10px;
+    }
+    .feeding-text {
+      h2 {
+        font-size: 22px;
+      }
+      p {
+        font-size: 8px;
+      }
+    }
+  }
+  footer {
+    padding-inline: 0;
+    .footer-wrapper {
+      border-radius: 0;
+    }
+  }
+
   .footer-wrapper {
     flex-direction: column;
     gap: 50px;
   }
+  .bunchFruits {
+    display: none;
+  }
+  .meatDesktop {
+    display: none;
+  }
 }
-@media screen and (min-width: 1024px) {
+
+@media (min-width: 767px) and (max-width: 1023px) {
+  .perfect-bundle {
+    .card-container {
+      flex-direction: column;
+      align-items: center;
+      .card {
+        padding: 17px;
+        gap: 7px;
+      }
+    }
+  }
+  .fast1 {
+    display: none;
+  }
+  .fast2 {
+    display: none;
+  }
+  .fast3 {
+    left: -278px;
+    width: 350px;
+  }
+  .fast-reliable-delivery-section {
+    padding-inline: 60px;
+    padding-block: 80px;
+  }
+  .work-is-demanding {
+    flex-direction: column-reverse;
+    height: auto;
+    gap: 48px;
+    padding-block: 32px;
+    padding-inline: 49px;
+    gap: 72px;
+    text-align: center;
+    article {
+      a {
+        align-self: center;
+      }
+    }
+  }
+  .kitchen-needs-section {
+    flex-direction: column;
+    padding-inline: 26px;
+    padding-top: 50px;
+    padding-bottom: 70px;
+    gap: 40px;
+    .grouped-pictures {
+      width: 100%;
+    }
+    article {
+      align-items: center;
+      h1 {
+        text-align: center;
+        font-size: 28px;
+      }
+      p {
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        gap: 5px;
+        font-weight: 400;
+        font-size: 7px;
+        line-height: 120px;
+      }
+    }
+    .mobile-kitchen-section-image {
+      display: block;
+      display: flex;
+      align-items: center;
+      .mobile-middle-img {
+        background: yellow;
+        border-radius: 50%;
+        display: flex;
+        padding: 20px;
+        justify-content: center;
+        align-items: center;
+      }
+    }
+    .grouped-pictures {
+      display: none;
+    }
+  }
+}
+
+@media screen and (min-width: 1023px) {
   .kitchen-needs-section {
     .grapeImg {
       top: 140px;
     }
   }
   .why-article-container > article {
+    padding-top: 20px;
     &:nth-child(odd) {
-      align-self: flex-end;
-    }
-    &:nth-child(even) {
       align-self: flex-start;
     }
+    &:nth-child(even) {
+      align-self: flex-end;
+    }
+  }
+  .fast-reliable-content {
+    .fast-reliable-text {
+      justify-content: center;
+      h2 {
+        font-size: 42px;
+      }
+    }
+  }
+  .fast1 {
+    width: 200px;
+    height: 420px;
+    top: -95px;
+    right: -30px;
+  }
+  .fast2 {
+    right: -10px;
+  }
+  .fast3 {
+    width: 400px;
+    top: -30px;
+    right: 70px;
   }
 }
